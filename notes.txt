@@ -1,0 +1,5 @@
+Practice Notes
+
+- Use GitHub to save work.
+- Keep files simple and clear.
+- Commit changes regularly.
